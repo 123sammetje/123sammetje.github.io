@@ -1,5 +1,5 @@
-[Mots Actifs – Frans oefenen (1).html](https://github.com/user-attachments/files/35950432/Mots.Actifs.Frans.oefenen.1.html)
-# 123sammetje.github.io<!doctype html>
+[Mots Actifs – Frans oefenen](https://github.com/user-attachments/files/35950432/Mots.Actifs.Frans.oefenen.1.html)
+# 123sammetje.github.io
 <html lang="nl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mots Actifs – Frans oefenen</title>
