@@ -268,4 +268,6 @@ function blitz(){let tm=60,sc=0,st=0,xp=0,pl=pool();
   document.querySelectorAll('.b2').forEach((b,j)=>b.onclick=()=>{if(o[j]==w){sc++;st++;xp+=5+Math.min(st,5)}else{st=0;tm=Math.max(0,tm-3)}nx()})};
  nx();TI=setInterval(()=>{tm--;if(tm<=0){add(xp);end(`Tijd om! ${sc} juist`,`+${xp} XP`)}else if(g('tt'))g('tt').textContent='⏱ '+tm},1000)}
 head();home();
+ <script data-goatcounter="https://123sammetje.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script>
 </script></body></html>
