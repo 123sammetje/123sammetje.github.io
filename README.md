@@ -1,5 +1,7 @@
-[Mots Actifs – Frans oefenen(1).html](https://github.com/user-attachments/files/35950432/Mots.Actifs.Frans.oefenen.1.html)
-# 123sammetje.github.io<!doctype html>
+# 123sammetje.github.io[Mots Actifs – Frans oefenen (2).html](https://github.com/user-attachments/files/35981537/Mots.Actifs.Frans.oefenen.2.html)
+<script data-goatcounter="https://123sammetje.goatcounter.com/count"
+        async src="//gc.zgo.at/count.js"></script></body></html>
+<!doctype html>
 <html lang="nl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mots Actifs – Frans oefenen</title>
@@ -214,7 +216,7 @@ const bk=()=>`<button class="bk" onclick="home()">← Menu</button>`;
 const run=f=>{LAST=f;f()};
 const sen=w=>w.s.replace(/\*/g,'');
 function end(a,b){clearInterval(TI);$(`<div class="card"><h2>${a}</h2><p>${b}</p></div><button class="b" onclick="LAST()">Opnieuw</button><button class="b g" onclick="home()">Menu</button>`)}
-function home(){clearInterval(TI);let L=lvl(),ch=(k,v,t)=>`<button class="ch ${cfg[k]==v?'on':''}" onclick="cfg.${k}=${JSON.stringify(v)};home()">${t}</button>`;
+function home(){clearInterval(TI);let L=lvl(),ch=(k,v,t)=>`<button class="ch ${cfg[k]==v?'on':''}" onclick='cfg.${k}=${JSON.stringify(v)};home()'>${t}</button>`;
  $(`<p class="l">Woordenschat</p><div class="row">${ch('e',0,'Alles')}${ch('e',1,'Étape 1')}${ch('e',2,'Étape 2')}${ch('e',3,'Étape 3')}</div>
  <p class="l">Richting</p><div class="row">${ch('d','fn','Frans → Nederlands')}${ch('d','nf','Nederlands → Frans')}${ch('d','mix','Door elkaar')}</div>
  <p class="l">${pool().length} woorden · kies een oefening</p><div class="grid">
@@ -270,4 +272,5 @@ function blitz(){let tm=60,sc=0,st=0,xp=0,pl=pool();
 head();home();
 </script>
 <script data-goatcounter="https://123sammetje.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script></body></html>
+        async src="//gc.zgo.at/count.js"></script>
+</body></html>
