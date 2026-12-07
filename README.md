@@ -1,8 +1,5 @@
 # 123sammetje.github.io
-[Mots Actifs – Frans oefenen (2).html](https://github.com/user-attachments/files/35981537/Mots.Actifs.Frans.oefenen.2.html)
-<script data-goatcounter="https://123sammetje.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script></body></html>
-<!doctype html>
+[Mots Actifs – Frans oefenen (2).html](https://github.com/user-attachments/files/35981537/Mots.Actifs.Frans.oefenen.2.html)<!doctype html>
 <html lang="nl"><head><meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Mots Actifs – Frans oefenen</title>
