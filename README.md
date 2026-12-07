@@ -270,5 +270,4 @@ function blitz(){let tm=60,sc=0,st=0,xp=0,pl=pool();
 head();home();
 </script>
 <script data-goatcounter="https://123sammetje.goatcounter.com/count"
-        async src="//gc.zgo.at/count.js"></script>
-</body></html>
+        async src="//gc.zgo.at/count.js"></script></body></html>
